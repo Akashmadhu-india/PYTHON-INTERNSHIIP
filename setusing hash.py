@@ -1,0 +1,14 @@
+a={10,20,30,10,20,30,10,20,30}
+print(len(a))
+print(hash(10))
+b={"Rama","sita","Rama","sita"}
+print(len(b))
+print(hash("Rama"))
+print(abs(hash("Rama")))
+c={10.1,20.2,30.3,10.1,20.2,30.3,10.1,20.2,30.3}
+print(len(c))
+print(hash(10.1))
+d={True,False,True,False}
+print(len(d))
+print(hash(True))
+print(hash(False))

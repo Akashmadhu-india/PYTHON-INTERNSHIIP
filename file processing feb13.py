@@ -1,0 +1,12 @@
+print("enter the filename")
+fname=input()
+fptr=open(fname,"a")
+for i in range(5):
+    eid=input("enter eid ")
+    ename=input("enter ename")
+    edes=input("enter the destination")
+    esal=input("enter the salary")
+    eaddr=input("enter emp address")
+    fptr.write(eid+"\t"+ename+"\t"+edes+"\t"+esal+"\t"+eaddr+"\n")
+fptr.close()
+print("5 employee detaails are stored in txt file")    

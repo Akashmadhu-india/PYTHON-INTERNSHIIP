@@ -1,0 +1,17 @@
+d={1:11,
+2:22,
+3:33,
+4:44
+}
+print(d)
+d1=d
+d[2]=222
+d[4]=444
+print(d)
+print(d1)
+d2=d.copy()
+d[2]=2222
+d[4]=4444
+print(d)
+print(d1)
+print(d2)

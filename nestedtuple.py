@@ -1,0 +1,7 @@
+a=(10,20,30,("Python","Java",(10.1,20.2,30.3)),40,50)
+print(a)
+print(len(a))
+print(a[5])
+print(a[3][0])
+print(a[3][2][2])
+print(a[3])

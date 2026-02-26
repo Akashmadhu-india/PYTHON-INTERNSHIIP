@@ -1,0 +1,5 @@
+import re
+text="Python is super super super easy."
+regex=r"or|and"
+data=re.findall(regex,text)
+print(data)

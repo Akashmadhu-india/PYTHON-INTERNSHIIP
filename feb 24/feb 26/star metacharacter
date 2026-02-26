@@ -1,0 +1,5 @@
+import re
+text="Python is ythonnot ppython and ppppython"
+regex=r"p*ython"
+data=re.findall(regex,text)
+print(data)
